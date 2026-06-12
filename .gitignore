@@ -1,0 +1,8 @@
+build/
+.vs/
+*.exe
+*.o
+*.obj
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
